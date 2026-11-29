@@ -5,13 +5,13 @@ summary: |2-
 tags:
   - Computational Philosophy
   - LLMs
-date: '2025-04-01T00:00:00Z'
+date: '2026-11-29T00:00:00Z'
 type: 'project'
 authors: 
   - gregor.betz
 
 # Optional external URL for project (replaces project detail page).
-external_link: 'https://huggingface.co/blog/ggbetz/argunauts-intro'
+external_link: 'https://debatelab.github.io/journal/argunauts_models_to_agents.html'
 
 image:
   # caption: Photo by rawpixel on Unsplash
