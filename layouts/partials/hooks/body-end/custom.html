@@ -1,3 +1,31 @@
 <script>
     localStorage.setItem('wcTheme', 0);
 </script>
+<script>
+  // Research section: clicking a topic chip inside a portfolio list filters the list in place
+  // (across all statuses) instead of following the link to the tag page.
+  document.addEventListener('click', function (e) {
+    var chip = e.target.closest('.projects-container .article-tags a[data-filter]');
+    if (!chip || typeof Isotope === 'undefined') return;
+    var container = chip.closest('.projects-container');
+    var iso = Isotope.data(container);
+    if (!iso) return; // Isotope not initialised yet: fall back to the tag page link.
+    e.preventDefault();
+
+    // data-filter is the item class set by blocks/portfolio.html, e.g. ".js-id-norms-of-public-reasoning"
+    iso.arrange({filter: chip.getAttribute('data-filter')});
+
+    // A tag filter spans all statuses: mark the "All" button as active.
+    var section = container.closest('section');
+    if (section) {
+      section.querySelectorAll('.project-filters a').forEach(function (button) {
+        button.classList.toggle('active', button.getAttribute('data-filter') === '*');
+      });
+      // The list may shrink a lot: bring the toolbar back into view.
+      var toolbar = section.querySelector('.project-toolbar') || section;
+      if (toolbar.getBoundingClientRect().top < 0) {
+        toolbar.scrollIntoView({behavior: 'smooth', block: 'center'});
+      }
+    }
+  });
+</script>

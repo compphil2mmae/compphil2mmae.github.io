@@ -14,28 +14,15 @@ sections:
           - research
       # Default filter index (e.g. 0 corresponds to the first `filter_button` instance below).
       default_button_index: 0
-      # Filter toolbar (optional).
-      # Add or remove as many filters (`filter_button` instances) as you like.
-      # To show all items, set `tag` to "*".
-      # To filter by a specific tag, set `tag` to an existing tag name.
-      # To remove the toolbar, delete the entire `filter_button` block.
+      # Filter toolbar: filter by project status (front matter `status: ongoing | completed`,
+      # default: ongoing). Topic tags are shown as clickable chips on each project instead.
       buttons:
+        - name: Ongoing
+          filter: .js-status-ongoing
+        - name: Completed
+          filter: .js-status-completed
         - name: All
-          tag: '*'
-        - name: Computational Philosophy
-          tag: Computational Philosophy
-        - name: LLMs
-          tag: LLMs
-        - name: Norms of (Public) Reasoning
-          tag: Norms of Public Reasoning
-        - name: Philosophical Methods
-          tag: Philosophical Methods
-        - name: Moral philosophy
-          tag: Moral philosophy
-        - name: Applied Ethics
-          tag: Applied Ethics
-        - name: British moral and social philosophy of the 19th century
-          tag: BMSP19
+          filter: '*'
     design:
       # Choose how many columns the section has. Valid values: '1' or '2'.
       columns: '1'

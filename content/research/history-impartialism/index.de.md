@@ -1,6 +1,7 @@
 ---
 title: The Philosophical History of Ethical Impartialism
 summary: "In collaboration with Tyler Paytas (Australian Catholic University, ACU), this DAAD-funded project aims to initiate the first extensive philosophical treatment of the history of ethical impartialism."
+# status: completed
 tags:
   - Moralphilosophie
   - BMSP19

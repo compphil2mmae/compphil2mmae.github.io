@@ -1,6 +1,7 @@
 ---
 title: 'Engineering Hate Speech'
 summary: Ziel des Projekts ist es, die Frage zu beantworten, was genau Hate Speech eigentlich ist -- oder was wir unter dem Begriff Hate Speech verstehen sollten.
+# status: completed
 tags:
   - Philosophische Methoden
   - Angewandte Ethik

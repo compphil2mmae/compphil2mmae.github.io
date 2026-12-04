@@ -334,3 +334,11 @@
 
 - id: feedback_widget_answer_negative
   translation: 😡 No
+
+# Project status (research section)
+
+- id: status_ongoing
+  translation: Ongoing
+
+- id: status_completed
+  translation: Completed

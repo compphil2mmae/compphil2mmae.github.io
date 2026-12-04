@@ -5,6 +5,7 @@ summary: |2-
   - study normative models of reasoning and argumentation;
   - carry out logical analyses of policy debates and scientific controversies;
   - develop methods and tools to improve the argumentative quality of public reasoning.  
+# status: completed
 tags:
   - Computational Philosophy
   - Norms of Public Reasoning

@@ -1,6 +1,7 @@
 ---
 title: Impartialism 
 summary: Within the framework of a formal model of practical deliberation, the project examines how different types of impartiality can be distinguished and what role they play in moral theorizing.
+# status: completed
 tags:
   - Moral philosophy
 date: '2016-01-01T00:00:00Z'

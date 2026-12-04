@@ -1,6 +1,7 @@
 ---
 title: Chancen von KI zur Stärkung unserer deliberativen Kultur (KIdeKu)
 summary: KIdeKu untersuchte die Chancen dieser Technologien zur Stärkung unserer deliberativen Kultur, und insbesondere zur Steigerung der Teilhabe an zivilgesellschaftlichen und politischen Debatten.
+status: completed
 tags:
   - LLMs
   - Angewandte Ethik

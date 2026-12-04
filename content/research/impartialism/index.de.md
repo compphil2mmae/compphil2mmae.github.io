@@ -1,6 +1,7 @@
 ---
 title: Impartialism 
 summary: Im Rahmen eines formalen Modells praktischer Deliberation untersucht das Projekt, wie sich verschiedene Arten von Unparteilichkeit unterscheiden lassen und welche Rolle sie in der moralischen Theoriebildung spielen.
+# status: completed
 tags:
   - Moralphilosophie
 date: '2016-01-01T00:00:00Z'

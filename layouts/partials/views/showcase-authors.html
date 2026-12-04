@@ -43,6 +43,12 @@
         {{- if $do_link}}</a>{{end -}}
       </div>
 
+      {{/* Status (only shown if completed) and clickable topic chips; chips filter the list in place (see hooks/body-end/custom.html). */}}
+      <div class="project-meta-chips">
+        {{ partial "project_status.html" (dict "page" $item "only_completed" true) }}
+        {{ partial "tags.html" $item }}
+      </div>
+
       {{ with $summary }}
       <div class="article-style">
         {{ . }}

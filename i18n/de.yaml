@@ -326,3 +326,11 @@
 
 - id: published_with
   translation: Published with {hugoblox} — the free, {repo_link}open source{/repo_link} website builder that empowers creators.
+
+# Project status (research section)
+
+- id: status_ongoing
+  translation: Laufend
+
+- id: status_completed
+  translation: Abgeschlossen
