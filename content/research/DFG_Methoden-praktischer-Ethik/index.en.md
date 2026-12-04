@@ -2,10 +2,11 @@
 title: Methods of practical ethics
 summary: |2- 
   The DFG-funded scientific network "Methods of Practical Ethics" will investigate moral philosophical methods in applied ethical contexts (such as AI, data protection, climate change, etc.) and reflect on the role of ethicists in the corresponding public discourses.
+# status: completed
 tags:
-  - Philosophical methods
-  - Moral Philosophy
-  - Applied ethics
+  - Philosophical Methods
+  - Moral philosophy
+  - Applied Ethics
 date: '2024-04-01T00:00:00Z'
 type: 'project'
 authors: 

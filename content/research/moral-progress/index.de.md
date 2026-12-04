@@ -1,6 +1,7 @@
 ---
 title: 'Utilitarismus und moralischer Fortschritt. Eine philosophiehistorische Analyse'
 summary: Dieses (von der Studienstiftung geförderte) Promotionsrojekt untersucht die Idee  moralischen Fortschritts in der utilitaristischen Tradition anhand einer Analyse der Konzeptionen von J.S. Mill, H. Sidgwick, P. Singer und D. Parfit).
+# status: completed
 tags:
   - Moralphilosophie
   - BMSP19

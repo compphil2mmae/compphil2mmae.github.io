@@ -1,6 +1,7 @@
 ---
 title: 'J.S. Mill, H. Sidgwick and the Transformation of Utilitarianism'
 summary: The project examines how and why the character of the utilitarian project has changed from Bentham and the Philosophic Radicals to John Stuart Mill and Sidgwick. 
+# status: completed
 tags:
   - BMSP19
 date: '2019-01-01T00:00:00Z'

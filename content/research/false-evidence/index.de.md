@@ -1,6 +1,7 @@
 ---
 title: Reasoning with False Evidence
 summary: Wie können Wissenschaftler mit falschen Evidenzen vernünftig argumentieren und zuverlässig auf Hypothesen können?
+# status: completed
 tags:
   - Computationale Philosophie
 

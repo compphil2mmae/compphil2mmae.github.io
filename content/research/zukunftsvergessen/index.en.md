@@ -1,6 +1,7 @@
 ---
 title: 'Forgetting the future'
 summary: What attitude should we have towards the future of humanity? (When) Is the future forgotten in public discourse?
+# status: completed
 tags:
   - Applied Ethics
   - Norms of Public Reasoning

@@ -2,6 +2,7 @@
 title: Philosophy of, and for LLMs
 summary: |2- 
   The success of LLMs is fascinating, puzzling and, of course, worrying. It requires our attention and philosophical reflection.
+# status: completed
 tags:
   - Computational Philosophy
   - LLMs

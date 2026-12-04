@@ -1,6 +1,7 @@
 ---
 title: seppl
 summary: AI-Powered E-Learning App for Argument Analysis.
+# status: completed
 tags:
   - Computational Philosophy
   - LLMs

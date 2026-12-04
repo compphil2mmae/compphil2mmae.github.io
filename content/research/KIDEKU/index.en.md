@@ -1,6 +1,7 @@
 ---
 title: Opportunities of AI to strengthen our deliberative culture (KIdeKu)
 summary: KIdeKu examined the opportunities offered by these technologies to strengthen our deliberative culture, and in particular to increase participation in civil society and political debates.
+status: completed
 tags:
   - LLMs
   - Applied Ethics

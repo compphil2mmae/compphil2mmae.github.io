@@ -1,6 +1,7 @@
 ---
 title: 'Utilitarianism and moral progress. A philosophical-historical analysis'
 summary: This doctoral project (funded by the Studienstiftung) examines the idea of moral progress in the utilitarian tradition by analyzing the conceptions of J.S. Mill, H. Sidgwick, P. Singer and D. Parfit).
+# status: completed
 tags:
   - Moral philosophy
   - BMSP19

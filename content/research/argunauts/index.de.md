@@ -2,6 +2,7 @@
 title: "Argunauts: Offene LLMs für Argumentanalyse mit Argdown"
 summary: |2- 
   Ziel des Open-Science Projektes Argunauts ist es, offene KI-Systeme zu entwickeln, die logische Argumentanalyse mit Argdown beherrschen.
+# status: completed
 tags:
   - Computationale Philosophie
   - LLMs

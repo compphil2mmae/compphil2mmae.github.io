@@ -199,3 +199,43 @@ p.a {
 // mark, .hlblue {
 //     background-color: rgb(178,205,251);
 // }
+
+/*************************************************
+ *  Research projects: status badge & topic chips
+ **************************************************/
+
+/* Chips row between title and summary in the research list */
+.view-showcase .project-meta-chips {
+  margin: 0.4rem 0 0.6rem;
+
+  .article-tags {
+    display: inline;
+    margin: 0;
+  }
+
+  .badge {
+    margin-bottom: 0.25rem;
+  }
+}
+
+.project-status {
+  color: #fff;
+  font-weight: 600;
+  margin-right: 0.35rem;
+}
+
+.project-status--ongoing {
+  background-color: #00876C; // same green as .btn-primary
+}
+
+.project-status--completed {
+  background-color: #6c757d;
+}
+
+.project-status-header {
+  margin: 0.25rem 0 0.75rem;
+
+  .project-status {
+    font-size: 0.85rem;
+  }
+}

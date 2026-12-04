@@ -2,6 +2,7 @@
 title: Argumentieren in der Schule
 summary: |2- 
   Ein DFG-gefördertes Wissenschaftliches Netzwerk zur Argumentationsdidaktik an der Schnittstelle zwischen Fachdidaktik und Fachwissenschaft. 
+# status: completed
 tags:
   - Norms of Public Reasoning
 date: '2019-04-01T00:00:00Z'

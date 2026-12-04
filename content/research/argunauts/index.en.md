@@ -2,6 +2,7 @@
 title: "Argunauts: Open LLMs that Master Argument Analysis with Argdown"
 summary: |2- 
   The aim of the open-science Argunauts project is to teach LLMs logical argument analysis and argument mapping with Argdown.
+# status: completed
 tags:
   - Computational Philosophy
   - LLMs

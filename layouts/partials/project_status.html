@@ -1,0 +1,9 @@
+{{/* Project status badge. Context: dict "page" <page> "only_completed" <bool>.
+     Status comes from front matter `status: ongoing | completed` (default: ongoing). */}}
+{{ $page := .page }}
+{{ if eq $page.Type "project" }}
+  {{ $status := lower ($page.Params.status | default "ongoing") }}
+  {{ if or (not .only_completed) (eq $status "completed") }}
+  <span class="badge project-status project-status--{{ $status }}">{{ i18n (printf "status_%s" $status) | default (title $status) }}</span>
+  {{ end }}
+{{ end }}

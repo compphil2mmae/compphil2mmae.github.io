@@ -1,0 +1,23 @@
+{{/* Local override of the HugoBlox tags partial (chips at the end of pages and in the research list).
+     Differences to upstream:
+     - Label is the tag as written in front matter (upstream shows Hugo's auto title, which title-cases it),
+       unless the term has its own page with a title (e.g. content/tags/bmsp19/_index.*.md).
+     - Each chip carries `data-filter`, the matching portfolio/Isotope class, used to filter the
+       research list in place (see hooks/body-end/custom.html). */}}
+{{ $page := . }}
+{{ with $page.Params.tags }}
+<div class="article-tags">
+  {{ range . }}
+    {{ $tag := trim . " " }}
+    {{ $term := site.GetPage (printf "/tags/%s" (urlize $tag)) }}
+    {{ $label := $tag }}
+    {{ $href := "" }}
+    {{ with $term }}
+      {{ $href = .RelPermalink }}
+      {{ if .File }}{{ $label = .Title }}{{ end }}
+    {{ end }}
+    {{ $filter := printf ".js-id-%s" (lower (replace $tag " " "-")) }}
+    <a class="badge badge-light" {{ with $href }}href="{{ . }}"{{ end }} data-filter="{{ $filter }}">{{ $label }}</a>
+  {{ end }}
+</div>
+{{ end }}

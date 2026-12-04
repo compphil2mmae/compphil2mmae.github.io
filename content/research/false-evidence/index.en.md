@@ -1,6 +1,7 @@
 ---
 title: Reasoning with False Evidence
 summary: How can scientists reason with false evidence and rely on hypotheses?
+# status: completed
 tags:
   - Computational Philosophy
 

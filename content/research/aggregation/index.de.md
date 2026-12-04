@@ -1,6 +1,7 @@
 ---
 title: Belief aggregation on argument maps in diverse and polarised groups
 summary: When citizens and their governments rely on expert panels for policy advice, should they favour a diversified group  composition? Should they avoid polarised expert panels?  
+# status: completed
 tags:
   - Computationale Philosophie
   - Norms of Public Reasoning

@@ -1,6 +1,7 @@
 ---
 title: 'E.E.C. Jones and British Women Philosophers in an Age of Transition'
 summary: Dieses Projekt untersucht die Rolle von weiblichen Philosophinnen in der Gründungsphase der professionellen, akademischen analytischen Philosophie ausgehend von Emily Elizabeth Constance Jones.
+# status: completed
 tags:
   - BMSP19
 date: '2023-10-01T00:00:00Z'

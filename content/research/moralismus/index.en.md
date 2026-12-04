@@ -1,9 +1,10 @@
 ---
 title: Moralism & the ethics of talking about morality 
 summary: When and how should we talk about morality, criticize others morally, make morality an issue? And what does this do to the norms of public deliberation?
+# status: completed
 tags:
-  - Moral Philosophy
-  - Applied ethics
+  - Moral philosophy
+  - Applied Ethics
   - Norms of Public Reasoning
 date: '2016-04-01T00:00:00Z'
 type: 'project'

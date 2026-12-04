@@ -1,6 +1,7 @@
 ---
 title: Moralismus & die Ethik des Sprechens über Moral 
 summary: Wann und wie sollen wir über Moral sprechen, andere moralisch kritisieren, die Moral zum Thema machen? Und was macht das mit den Normen des öffentlichen Deliberierens?
+# status: completed
 tags:
   - Moralphilosophie
   - Angewandte Ethik

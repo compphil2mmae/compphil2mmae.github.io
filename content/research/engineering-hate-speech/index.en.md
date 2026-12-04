@@ -1,9 +1,10 @@
 ---
 title: 'Engineering Hate Speech'
 summary: The aim of the project is to answer the question of what exactly hate speech actually is - or what we should understand by the term hate speech.
+# status: completed
 tags:
-  - Philosophical methods
-  - Applied ethics
+  - Philosophical Methods
+  - Applied Ethics
   - Norms of Public Reasoning
 date: '2019-04-01T00:00:00Z'
 type: 'project'

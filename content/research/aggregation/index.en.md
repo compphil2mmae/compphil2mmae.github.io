@@ -1,10 +1,11 @@
 ---
 title: Belief aggregation on argument maps in diverse and polarised groups
 summary: When citizens and their governments rely on expert panels for policy advice, should they favour a diversified group  composition? Should they avoid polarised expert panels?  
+# status: completed
 tags:
   - Computational Philosophy
   - Norms of Public Reasoning
-  - Applied Ethics 
+  - Applied Ethics
 date: '2024-07-01T00:00:00Z'
 type: 'project'
 authors: 
