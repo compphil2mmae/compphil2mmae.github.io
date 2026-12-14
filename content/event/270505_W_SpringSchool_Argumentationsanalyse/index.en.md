@@ -83,7 +83,7 @@ During the Spring School, participants will work on reconstructing an argument, 
 The Spring School is aimed at undergraduate and graduate students (B.A. and M.A.) as well as PhD students from all disciplines. Basic knowledge of logic is required.
 
 ## Costs
-Participation (including accommodation and meals) is free of charge. Travel expenses can be partially reimbursed.
+Participation (including accommodation and meals) is free of charge. You would need to cover the cost of travelling to and from the venue yourself.
 
 ## Application
 - Informal letter of application

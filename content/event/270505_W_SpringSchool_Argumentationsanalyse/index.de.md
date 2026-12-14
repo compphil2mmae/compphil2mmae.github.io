@@ -103,7 +103,7 @@ Studierende verschiedener Universitäten gehören können.
 Die Spring School richtet sich an Studierende (B.A. und M.A.) sowie Doktorand:innen aller Fachrichtungen. Vorausgesetzt werden elementare Logikkenntnisse.
 
 ## Kosten
-Teilnahme (inkl. Unterkunft und Verpflegung) kostenlos. Reisekosten können anteilig erstattet werden.
+Teilnahme (inkl. Unterkunft und Verpflegung) kostenlos. Die Kosten für An- und Abreise müssten jeweils selbst getragen werden.
 
 ## Bewerbung
 - Formloses Anschreiben
