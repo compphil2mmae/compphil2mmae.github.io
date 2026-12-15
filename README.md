@@ -24,6 +24,34 @@ Unter `/data/links.yml` liegt eine Sammlung an Links, die mit `{{< link "link-id
 6. Push commit to remote repository `compphil2maae.github.io`
 7. wait a couple of minutes & check auto deployment by visiting https://compphil2mmae.github.io/actions
 
+## Hugo-Version (mise-Pin)
+
+**Das Problem (Dez. 2026):** Nach einem Hugo-Update auf dem Laptop (≥ v0.170) schlug `hugo server` fehl:
+- Hugo v0.170 hat die *extended*-Edition mit eingebettetem LibSass entfernt; Sass wird nur noch über externes Dart Sass kompiliert → Fehler `TOCSS-DART: ... Dart Sass not found` (und als Folge davon `nil pointer evaluating resource.Resource.RelPermalink`).
+- Seit Hugo v0.156 sind `cascade._target` (in `config/_default/hugo.yaml`) und `.Site.Data` (in den Templates des Themes *blox-bootstrap v5.9.7*) entfernt worden → `ERROR deprecated: ... and subsequently removed`.
+- Die Website im Deployment war davon **nicht** betroffen, da der GitHub-Workflow in `.github/workflows/publish.yml` die Hugo-Version über `WC_HUGO_VERSION: '0.151.2'` festpinnt.
+
+**Die Lösung:** Die Hugo-Version wird pro Projekt über [mise](https://mise.jdx.dev/) festgenagelt — festgehalten in der eingecheckten Datei `mise.toml` (Tool `hugo-extended@0.151.2`; die *extended*-Variante ist nötig, weil die Seite SCSS mit LibSass kompiliert).
+
+Einrichtung nach dem Klonen bzw. auf einem neuen Rechner:
+
+```fish
+# mise installieren (einmalig): siehe https://mise.jdx.dev/getting-started.html
+# in ~/.config/fish/config.fish (bzw. bash/zsh-Äquivalent):
+mise activate fish | source
+# im Repo:
+mise install          # installiert hugo-extended 0.151.2
+hugo version          # muss "v0.151.2-...+extended" zeigen
+```
+
+Innerhalb dieses Repos löst `hugo` danach automatisch auf die gepinnte Version auf (außerhalb weiterhin auf die systemweite).
+
+**Wichtig:** Wenn die Hugo-Version je geändert wird, dann **beide** Stellen gemeinsam anpassen:
+- `mise.toml` (lokale Entwicklung)
+- `WC_HUGO_VERSION` in `.github/workflows/publish.yml` (Deployment)
+
+Hinweis: Neuere Hugo-Versionen erfordern neben der Anpassung von `cascade._target` → `cascade.target`, `languageCode`/`languageName` → `locale`/`label` und `imaging.quality` → `imaging.jpeg.quality` etc. auch ein Theme-Update der Hugo-Blox-Module (v5.9.7 nutzt `.Site.Data`). Bis dahin einfach beim Pin bleiben.
+
 ## Editing
 To create new content, the clean way ist to run `hugo new content/publication/<my-publication>` (e.g. for a publication, but also for event, post, etc.).  
 Since bundled (multiple file) archetypes don't work with the content kind flag, there is a script for the research seminar to facilitate the process.  

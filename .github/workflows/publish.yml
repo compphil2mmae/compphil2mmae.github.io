@@ -1,6 +1,8 @@
 name: Deploy website to GitHub Pages
 
 env:
+  # Must stay in sync with the local pin in mise.toml (see README).
+  # 'extended' is required: the site compiles SCSS with the embedded LibSass.
   WC_HUGO_VERSION: '0.151.2'
 
 on:
