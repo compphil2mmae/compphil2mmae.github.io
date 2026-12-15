@@ -1,9 +1,0 @@
-{
- "compilerOptions": {
-  "paths": {
-   "*": [
-    "../../../.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/!hugo!blox/hugo-blox-builder/modules/blox-bootstrap/v5@v5.9.7/assets/*"
-   ]
-  }
- }
-}
